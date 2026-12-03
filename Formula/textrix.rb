@@ -8,18 +8,18 @@ class Textrix < Formula
   head "https://github.com/seamoss/Textrix.git", branch: "master"
 
   on_macos do
-    url "https://github.com/seamoss/Textrix/releases/download/v0.26.0/textrix-v0.26.0-universal-apple-darwin.tar.gz"
-    sha256 "0243492a950100dbb71c0c11915fe72d0c526edce6c54e66c33c0bf3405f77be"
+    url "https://github.com/seamoss/Textrix/releases/download/v0.26.1/textrix-v0.26.1-universal-apple-darwin.tar.gz"
+    sha256 "9c89b8e0db1229f9f54d5b6dbcc58b465246b2c1836b0e3815a5263ab34557d3"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seamoss/Textrix/releases/download/v0.26.0/textrix-v0.26.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "994bcd7d89eac8d30d2d77d297847e61dcaa8f35011a85962389eeb1a6cfe888"
+      url "https://github.com/seamoss/Textrix/releases/download/v0.26.1/textrix-v0.26.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0c6ff9fd26ee36a1600906388727a3c2f42b36a2ac12d95c661478ac053b1d37"
     end
     on_intel do
-      url "https://github.com/seamoss/Textrix/releases/download/v0.26.0/textrix-v0.26.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a4e0b62a716e81b2a3889e80d0c5430df20d79788037a37c0b50744c6f94ff3e"
+      url "https://github.com/seamoss/Textrix/releases/download/v0.26.1/textrix-v0.26.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b56c971a269c45aadc7ecdeed9c558d33af0de808dd230b345ed079dd7f0d8de"
     end
   end
 
